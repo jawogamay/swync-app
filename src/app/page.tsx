@@ -23,7 +23,7 @@ export default function Home() {
               <Button variant="ghost">Sign In</Button>
             </Link>
             <Link href="/auth/signup">
-              <Button>Get Started</Button>
+              <Button variant="primary">Get Started</Button>
             </Link>
           </div>
         </div>
@@ -184,7 +184,7 @@ export default function Home() {
             Join thousands of professionals who are already building meaningful connections on Swync.
           </p>
           <Link href="/auth/signup">
-            <Button size="lg" className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700">
+            <Button size="lg" variant="primary">
               Get Started for Free
             </Button>
           </Link>
